@@ -1,0 +1,16 @@
+Source: silver-sddm
+Section: kde
+Priority: optional
+Maintainer: NexusSfan <nexussfan@duck.com>
+Standards-Version: 3.8.4
+Vcs-Git: https://github.com/sonicde-debian/silver-sddm.git
+Vcs-Browser: https://github.com/sonicde-debian/silver-sddm
+Homepage: https://github.com/Sonic-DE/silver-sddm
+
+Package: sddm-theme-silver
+Architecture: all
+Description: Sonic Silver is an SDDM theme fork based on the AndromiX-SDDM-Theme project by Ziednaga, with fixes.
+Depends: qml6-module-qtquick
+Recommends: sddm
+Provides: sddm-theme
+Homepage: https://github.com/Sonic-DE/silver-sddm
