@@ -4,6 +4,6 @@
 	dh $@
 
 override_dh_auto_install:
-	mkdir -p /usr/share/sddm/themes/
+	mkdir -p debian/tmp/usr/share/sddm/themes/
 	cp -r Sonic-Silver debian/tmp/usr/share/sddm/themes/
 	cp -r Sonic-Silver-Light debian/tmp/usr/share/sddm/themes/
